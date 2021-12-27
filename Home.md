@@ -1,0 +1,1 @@
+Welcome to the BerkeleyTrafficSimPATH Package. This wiki will serve to elaborate on certain development conditions of the package. Including class documentation, build scripts, and dev ops. At it's current spec the package can only be run on linux86_64 computer for both usage and development.
